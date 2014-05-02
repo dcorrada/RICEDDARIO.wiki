@@ -16,3 +16,6 @@ Some of the script contained in the subdirectories are covered by separate licen
 
 #### [QUEST - QUeue your ScripT](https://github.com/dcorrada/RICEDDARIO/wiki/QUEST)
 `QUEST.client.pl` `QUEST.server.pl`
+
+#### [PDB2CASTp](https://github.com/dcorrada/RICEDDARIO/wiki/PDB2CASTp)
+`PDB2CASTp.pl`
