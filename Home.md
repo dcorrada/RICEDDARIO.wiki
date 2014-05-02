@@ -14,8 +14,8 @@ Some of the script contained in the subdirectories are covered by separate licen
 #### [EMMA - Empathy Motions along fluctuation MAtrix](https://github.com/dcorrada/RICEDDARIO/wiki/EMMA) 
 `EMMA.reloaded.pl`
 
-#### [QUEST - QUeue your ScripT](https://github.com/dcorrada/RICEDDARIO/wiki/QUEST)
-`QUEST.client.pl` `QUEST.server.pl`
-
 #### [PDB2CASTp](https://github.com/dcorrada/RICEDDARIO/wiki/PDB2CASTp)
 `PDB2CASTp.pl`
+
+#### [QUEST - QUeue your ScripT](https://github.com/dcorrada/RICEDDARIO/wiki/QUEST)
+`QUEST.client.pl` `QUEST.server.pl`
