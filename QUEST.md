@@ -41,9 +41,14 @@ You can launch the server at boot and redirect the standard output to a log file
 The file _/etc/init.d/QUEST.server.sh_ is a simple bash script like the following:
 
     #!/bin/sh
-
+    
+    export USER=root
     nice -n 19 /usr/local/RICEDDARIO/QUEST/QUEST.server.pl > /var/log/QUEST.server.log &
     
+Finally register your script:
+
+    $ cd /etc/init.d
+    $ update-rc.d QUEST.server.sh defaults
 
 ## 2. SUBMITTING AND MANAGING JOBS
 The client script should be launched as local user. In order to reproduce the subsequent example of commands make a copy of the _demo_ folder:
