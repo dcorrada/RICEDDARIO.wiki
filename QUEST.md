@@ -30,6 +30,21 @@ Server can be stopped by press `CTRL+C`:
 
     [2014/04/30 17:58:51] QUEST server stopped
 
+### 1.1 Launch the server as a daemon
+
+You can launch the server at boot and redirect the standard output to a log file:
+
+    $ sudo su
+    $ touch /var/log/QUEST.server.log
+    $ vim /etc/init.d/QUEST.server.sh
+
+The file _/etc/init.d/QUEST.server.sh_ is a simple bash script like the following:
+
+    #!/bin/sh
+
+    nice -n 19 /usr/local/RICEDDARIO/QUEST/QUEST.server.pl > /var/log/QUEST.server.log &
+    
+
 ## 2. SUBMITTING AND MANAGING JOBS
 The client script should be launched as local user. In order to reproduce the subsequent example of commands make a copy of the _demo_ folder:
 
