@@ -30,7 +30,7 @@ Server can be stopped by press `CTRL+C`:
 
     [2014/04/30 17:58:51] QUEST server stopped
 
-### 1.1 Launch the server as a daemon
+### 1. 1. Launch the server as a daemon
 
 You can launch the server at boot and redirect the standard output to a log file:
 
@@ -120,7 +120,8 @@ From the jobs list we can also view the list of jobIDs, so you can kill your run
     job [KFB3FM99] has been killed
 
 
-## 3. SERVER LOGS
+### 2. 1. Server logs
+
 If you switch to the terminal in which the server has been launched realtime log messages are printed in order to track the activities of the client:
 
     [2014/04/30 22:16:08] server initialized
@@ -136,3 +137,53 @@ If you switch to the terminal in which the server has been launched realtime log
     ^C
     
     [2014/04/30 22:17:12] QUEST server stopped
+
+### 2. 2. Managing jobs that come from Schrodinger Suite
+
+Since the Schrodinger Suite jobs are already scheduled by an internal job manager, scripts that call them should be treated carefully. In first instance, the _.sh_ files need to have specific lines, like the following example:
+
+    #!/bin/sh
+
+    # export the environment vars
+    export SCHRODINGER=/usr/local/schrodinger_2012
+    export LM_LICENSE_FILE=62158@192.168.1.4
+
+    # launch the job
+    $SCHRODINGER/macromodel minijob
+
+
+In this script you need to export the environment variables of the Schrodinger software and related license manager host.
+
+**WARNING:** do not launch more than a single Schrodinger job per _.sh_ script file.
+
+Finally, the option `-s` must be spcified during the job submission:
+
+    $ QUEST.client.pl -s erwin.sh
+
+If you take a look to the joblist you will see that these job are flagged by an additional note while running:
+
+    $ QUEST.client.pl -l
+    
+    Avalaible threads 0 of 4
+    
+    --- JOB RUNNING ---
+    [2014/05/07 15:21:53]     dario  2  76PJL237  </home/dario/tmp/schro/parent.sh> null
+    [2014/05/07 15:22:19]     dario  1  UE2YWZ2J  </home/dario/tmp/schro/erwin.sh> [Schrodinger lbpc7-0-536a338b]
+    
+    --- JOB QUEUED ---
+    [2014/05/07 15:22:03]     dario  3  R9B7KW99  </home/dario/tmp/schro/child.sh>
+    [2014/05/07 15:22:28]     dario  4  LVSTVZL2  </home/dario/tmp/schro/erwin2.sh>
+    
+Such notes are the JobIDs (e.g. _lbpc7-0-536a338b_) assigned by the Schrodinger job manager. When you try to kill one of these jobs you will receive a warning like this:
+
+
+    $ QUEST.client.pl -k UE2YWZ2J
+    
+    [...]
+    
+    server is killing...
+    killing the Schrodinger's cat is unsafe, try to use the following commad:
+
+        $ $SCHRODINGER/jobcontrol -kill lbpc7-0-536a338b
+    
+You are encouraged to kill Schrodinger jobs from the _jobcontrol_ tool when they are already started (ie _running_). Those jobs still _queued_ can be killed as usual by the `-k` option.
