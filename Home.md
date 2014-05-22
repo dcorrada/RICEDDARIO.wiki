@@ -8,6 +8,8 @@ Some of the script contained in the subdirectories are covered by separate licen
 
 ### Table of contents:
 
+#### [CONTRIBUTORS](https://github.com/dcorrada/RICEDDARIO/wiki/CONTRIBUTORS)
+
 #### [Package installation](https://github.com/dcorrada/RICEDDARIO/wiki/INSTALLATION)
 `INSTALL.pl`
 
