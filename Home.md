@@ -21,3 +21,6 @@ Some of the script contained in the subdirectories are covered by separate licen
 
 #### [QUEST - QUeue your ScripT](https://github.com/dcorrada/RICEDDARIO/wiki/QUEST)
 `QUEST.client.pl` `QUEST.server.pl`
+
+#### [ISABEL - ISabel is Another BEppe Layer](https://github.com/dcorrada/RICEDDARIO/wiki/ISABEL)
+`ISABEL.pl` `BRENDA.pl` `BRENDAppi.pl`
