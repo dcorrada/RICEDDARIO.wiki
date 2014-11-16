@@ -13,6 +13,9 @@ Some of the script contained in the subdirectories are covered by separate licen
 #### [Package installation](https://github.com/dcorrada/RICEDDARIO/wiki/INSTALLATION)
 `INSTALL.pl`
 
+#### [DONKEY - DON't use KnimE Yet](https://github.com/dcorrada/RICEDDARIO/wiki/DONKEY)
+`DONKEY.pl`
+
 #### [EMMA - Empathy Motions along fluctuation MAtrix](https://github.com/dcorrada/RICEDDARIO/wiki/EMMA) 
 `EMMA.reloaded.pl`
 
