@@ -1,6 +1,14 @@
 DONKEY (DO Not use KnimE Yet) is a script for performing a full docking workflow using the software tool offered from the [Schrodinger suite](http://www.schrodinger.com/) (the current version has been tested on Schrodinger suite 2014).
 
-Since the pipeline run through several parallel calculation steps, it is required that the [QUEST](https://github.com/dcorrada/RICEDDARIO/wiki/QUEST) server is already running.
+## Requirements
+
+* [Schrodinger suite](http://www.schrodinger.com/)
+* [R v2.10.0](http://www.r-project.org/) or higher
+
+EMMA also requires the following Perl libraries
+
+* [Statistics::Descriptive](http://search.cpan.org/~shlomif/Statistics-Descriptive-3.0607/lib/Statistics/Descriptive.pm)
+* [Text::CSV](http://search.cpan.org/~makamaka/Text-CSV-1.32/lib/Text/CSV.pm)
 
 ## Launching the script
 
