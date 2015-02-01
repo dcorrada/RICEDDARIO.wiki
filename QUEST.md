@@ -101,7 +101,7 @@ Finally, the option `-s` must be specified during the job submission:
 
     $ QUEST.client.pl -s mmgbsa.00001.sh
 
-**NOTE:** the option `-s` is deprecated, where possible Schrodinger jobs sould be run with `NOJOBID` flag activated. The following script does not need the use of `-s` option:
+**NOTE:** the option `-s` is deprecated, where possible Schrodinger jobs sould be run with `NOJOBID` flag. The following script does not need the use of `-s` option:
 
     #!/bin/sh
 
