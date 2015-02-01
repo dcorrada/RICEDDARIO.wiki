@@ -101,7 +101,7 @@ Finally, the option `-s` must be specified during the job submission:
 
     $ QUEST.client.pl -s mmgbsa.00001.sh
 
-The option `-s` is **deprecated**, where possible Schrodinger jobs sould be run with `NOJOBID` flag activated. The following script does not need the use of `-s` option:
+**NOTE:** the option `-s` is deprecated, where possible Schrodinger jobs sould be run with `NOJOBID` flag activated. The following script does not need the use of `-s` option:
 
     #!/bin/sh
 
@@ -155,7 +155,7 @@ You can kill your running/queued jobs every time with `-k` option:
 
     $ QUEST.client.pl -k 0Y01628R
 
-**NOTE:** killing Schrodinger jobs (ie those shell script launched with `-s` option) is not managed by QUEST. As a result the following message will be displayed:
+**NOTE:** killing Schrodinger jobs (ie those shell scripts launched with `-s` option) is not managed by QUEST. As a result the following message will be displayed:
 
     REJECTED: try to use the following commad
 
