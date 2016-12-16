@@ -96,7 +96,7 @@ ISABEL produce as a result the following files:
 
 * `BRENDA.IMATRIX.png` summary image with the interaction energy matrix and hotspot profile.
 
-![BRENDA.IMATRIX.png](https://www.dropbox.com/s/58rqr57kemdpe6j/BRENDA.IMATRIX.png?dl=0)
+[BRENDA.IMATRIX.png](https://www.dropbox.com/s/58rqr57kemdpe6j/BRENDA.IMATRIX.png?dl=0)
 
 In the graphical representation of the interaction energy matrix the color 
 ramp scale is defined within the option `-range`. The blue regions higlight stabilizing contributions while the red regions highlight destabilizing contributions to the overall stabilization energy (in kcal/mol).
