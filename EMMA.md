@@ -116,11 +116,11 @@ The file _RAGE.cluster.log_ lists how the timeframes have been clustered:
 
 The output of the hierarchical clustering will be shown by the file _dist.matrix.png_:
 
-![dist.matrix.png](https://dl.dropboxusercontent.com/u/12457820/GitHub/dist.matrix.png)
+[dist.matrix.png](https://www.dropbox.com/s/r82gqn69de6wfjt/dist.matrix.png?dl=0)
 
 The rank aggregation algorithm suggests the best number of clusters, ie at what height the dendrogram should be pruned (file _RankAggreg.png_):
 
-![RankAggreg.png](https://dl.dropboxusercontent.com/u/12457820/GitHub/RankAggreg.png)
+[RankAggreg.png](https://www.dropbox.com/s/wh5f0qzvvgqklv6/RankAggreg.png?dl=0)
 
 The file _cluster.summary.csv_ lists the tabulated values of the criteria adopted to process the cluster analysis:
 
@@ -186,12 +186,12 @@ In order to emphasize the coordinated motion the DF matrix is then eigen decompo
 
 Afterwards, the DF matrix will be reconstructed on the basis of the above selected eigenvectors:
 
-![DF.matrix.png](https://dl.dropboxusercontent.com/u/12457820/GitHub/DF.matrix.png)
+[DF.matrix.png](https://www.dropbox.com/s/cgd3h9w3kuqav62/DF.matrix.png?dl=0)
 
 In the file _DF.matrix.png_ the darker areas highlight the more mechanically coordinated regions of your proteins.
 
 The long range mechanical coordination will be subsequently refined by plotting the communication propensity CP matrix:
 
-![CP.matrix.png](https://dl.dropboxusercontent.com/u/12457820/GitHub/CP.matrix.png)
+[CP.matrix.png](https://www.dropbox.com/s/9y3ul1q0z7q081v/CP.matrix.png?dl=0)
 
 The long range mechanical coordination threshold is specified with the `-cp` option (in Angstrom). Usually, in multidomain proteins, the cutoff value could be defined as the maximum length of the biggest domain.
