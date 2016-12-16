@@ -1,4 +1,4 @@
-## RICEDDARIO ![Copyright](http://i.creativecommons.org/l/by/4.0/88x31.png) 
+## RICEDDARIO
 
 Dario Corrada - [dario.corrada@gmail.com](dario.corrada@gmail.com)
 
